@@ -1,8 +1,8 @@
 Lab 2-1 involves setting up Packet Tracer and using it to deploy, cable, and ping devices.
 
 <br>Useful Instructions:
-To delete something on Packet Tracer, highlight it and press the delete key.
-To place text in Packet Tracer, click Place Note and type the desired text.
+<br>To delete something on Packet Tracer, highlight it and press the delete key.
+<br>To place text in Packet Tracer, click Place Note and type the desired text.
 
 
 <br>How do you deploy workstations and switches in Packet Tracer?
