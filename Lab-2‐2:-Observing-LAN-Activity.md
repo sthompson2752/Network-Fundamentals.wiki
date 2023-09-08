@@ -1,6 +1,7 @@
 Lab 2-2 involved
 
-
+<br>Useful Commands/Instructions:
+<br>
 
 <br>What is a MAC address and what are its components?
 <br>
