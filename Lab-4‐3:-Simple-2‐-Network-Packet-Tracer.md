@@ -1,7 +1,7 @@
-This lab introduced the router in Packet Tracer and had users set up a more complex neatwork.
+This lab introduced the router in Packet Tracer and had users set up a more complex network.
 
 <br>Useful Instructions
-<br>
+<br>Click on 'Simulation' in the bottom right corner to simulate a ping
 
 <br>Document the use of "Simulation Mode"
 <br>
