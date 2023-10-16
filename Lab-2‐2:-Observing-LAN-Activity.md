@@ -3,6 +3,7 @@ Lab 2-2 involved using Wireshark for the first time to view the movement of pack
 <br>Useful Commands/Instructions:
 <br>ip show all: This is the same as ipconfig /all but for Kali instead
 <br>physical address: This is the same as the MAC address
+<br>MAC addresses have 48 bits, IPv4 have 32, and IPv6 have 128
 
 <br>What is a MAC address and what are its components?
 <br>A media access control address, or MAC address, is an identifying network address for the network interface controller (NIC) that is twelve hexadecimal digits long. It is made of six hex digits at the beginning that represent the NIC's vendor/manufacturer and six following digits that represent the serial number assigned to that specific device.
