@@ -3,6 +3,7 @@ Lab 2-2 involved using Wireshark for the first time to view the movement of pack
 <br>Useful Commands/Instructions:
 <br>ip show all: This is the same as ipconfig /all but for Kali instead
 <br>physical address: This is the same as the MAC address
+<br> MAC address is layer 2 (data link), IP address is layer 3 (network) - physical, data link, network, transport, session, presentation, application
 <br>MAC addresses have 48 bits, IPv4 have 32, and IPv6 have 128
 
 <br>What is a MAC address and what are its components?
