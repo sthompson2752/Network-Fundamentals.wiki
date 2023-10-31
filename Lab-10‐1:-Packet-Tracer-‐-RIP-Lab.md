@@ -1,9 +1,15 @@
-This lab...
+This lab involved using Packet Tracer to utilize RIP routing in a series of networks.
 
 <br>Useful Instructions:
-<br>...
+<br>Visualize the RIP occurring by going into simulation mode, clearing all filters, and adding RIP as the only filter in the simulation panel. Fast forward time and RIP packets will be seen moving across the networks.
+<br>View RIP packet details by clicking on the desired packet in the simulation panel and going to "Inbound PDU details". You can tell what the destination is by looking at the top of the panel. It will say "PDU Information at Device: XX". The packet information is under "Rip v.1" and "Rip Route Packet".
 
-<br>Configuring RIPv2 on Cisco
-<br>...
+<br>Configuring RIPv2 on Cisco:
+<br>1. Open a router and navigate to the RIP routing section. This will automatically run the command "router rip" in the command prompt.
+<br>2. Navigate to the CLI and enter the command "version 2". This changes the RIP to RIPv2.
+<br>3. Use the command "network x.x.x.x" to add the necessary networks to the router.
+<br>4. To determine what network addresses to use, add any network address that is directly connected to that router.
+<br>5. Double check that the commands worked by going to the RIP routing section under Config. The network addresses added should appear there.
+<br>6. Network addresses can also be added via the RIP routing section. Both ways do the same thing.
 
-<br>...troubleshooting
+<br>When adding the 10.10.10.0 and 10.10.20.0 networks to the routers for RIP, the routers kept adding the addresses as 10.0.0.0. I asked Professor Amy about this and she was not sure why that was happening. Although it was odd, all of the devices in the networks were still able to ping each other and all the appropriate networks appeared in the routing tables. No problems were caused other than some confusion on my part.
