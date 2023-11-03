@@ -8,6 +8,7 @@ This lab involved using Packet Tracer to utilize RIP routing in a series of netw
 <br>1. Open a router and navigate to the RIP routing section. This will automatically run the command "router rip" in the command prompt.
 <br>2. Navigate to the CLI and enter the command "version 2". This changes the RIP to RIPv2.
 <br>3. Use the command "network x.x.x.x" to add the necessary networks to the router.
+<br>4. To determine what networks to add, add any network that is directly connected to the router.
 <br>4. Double check that the commands worked by going to the RIP routing section under Config. The network addresses added should appear there.
 <br>5. Network addresses can also be added via the RIP routing section. Both ways do the same thing.
 
