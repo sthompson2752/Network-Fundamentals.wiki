@@ -4,6 +4,10 @@ This lab involved using Packet Tracer to introduce wireless connections between 
 <br>Settings must be saved in the Wireless Router every time a tab is changed
 <br>Use crossover cables between the routers and server
 <br>Connect to the Web Server by going to the web browser of an end device and typing in the Web Server's IP address
+<br>Access point is the spot that interconnects data from the wireless LAN to the wired network
+<br>SSID is service set identifier, or "name" of wireless network. Identifies what wireless data traffic is allow to connect to a network, access point uses it to see if client can become member of wireless network
+<br>Wi-fi channels work at 2.4 GHz frequency... 11 channels (1, 6, and 11 only).
+<br>WPA2 is wi-fi protected access, authentication (pre-shared key - password for SSID or enterprise - integrated with organization directory) and encryption
 
 <br>To configure the Wireless Router:
 <br>Go to the GUI tab in the Wireless Router
