@@ -3,6 +3,7 @@ This lab involved using Packet Tracer to configure a router so that devices in d
 <br>Useful Instructions:
 <br>Use a straight through cable to connect the switch to the router.
 <br>Make the interface that connects the switch and router a Trunk.
+<br>Use router 1841 and switch 2960 24TT.
 
 <br>To fix the error in the router configuration:
 <br>Go the the CLI of the router, type exit until Router# is reached.
