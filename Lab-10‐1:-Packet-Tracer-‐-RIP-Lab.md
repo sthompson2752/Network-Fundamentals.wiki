@@ -4,6 +4,7 @@ This lab involved using Packet Tracer to utilize RIP routing in a series of netw
 <br>Visualize the RIP occurring by going into simulation mode, clearing all filters, and adding RIP as the only filter in the simulation panel. Fast forward time and RIP packets will be seen moving across the networks.
 <br>View RIP packet details by clicking on the desired packet in the simulation panel and going to "Inbound PDU details". You can tell what the destination is by looking at the top of the panel. It will say "PDU Information at Device: XX". The packet information is under "Rip v.1" and "Rip Route Packet".
 <br>Use router 2811 and switch 2960.
+<br>Use red timer cable.
 
 <br>Configuring RIPv2 on Cisco:
 <br>1. Open a router and navigate to the RIP routing section. This will automatically run the command "router rip" in the command prompt.
