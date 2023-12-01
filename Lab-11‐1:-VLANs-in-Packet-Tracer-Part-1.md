@@ -2,6 +2,7 @@ This lab used Packet Tracer to introduce the concept of VLANs and how they affec
 
 <br>Useful Instructions:
 <br>Use crossover cables when connecting switches.
+<br>Devices on the same VLANs have connected IPs, not the ones connected to the same switch.
 
 <br>Creating VLANs on a switch:
 <br>Navigate to the config tab of the switch that is being used to create VLANs. Click on the VLAN database.
